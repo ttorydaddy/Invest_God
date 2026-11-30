@@ -3,11 +3,11 @@
   "dry_run": true,
   "trial_days": 30,
   "start_date": "2026-11-23",
-  "last_updated_date": "2026-11-30",
-  "day_num": 8,
+  "last_updated_date": "2026-12-01",
+  "day_num": 9,
   "initial_capital_krw": 100000000.0,
   "hwm_krw": 100150584.13,
-  "total_equity_krw": 100150584.13,
+  "total_equity_krw": 100111024.7,
   "buckets": {
     "crypto_short_turbo1": {
       "name": "① 단기 코인 (Turbo-1)",
@@ -20,35 +20,35 @@
     "krx_medium_d3": {
       "name": "② 중기 KRX (D-3)",
       "initial_krw": 28330000.0,
-      "cash_krw": 28343585.67,
-      "equity_krw": 28343585.67,
-      "last_interest_date": "2026-11-30",
-      "last_action_date": "2026-11-30",
+      "cash_krw": 28345527.01,
+      "equity_krw": 28345527.01,
+      "last_interest_date": "2026-12-01",
+      "last_action_date": "2026-12-01",
       "holdings_summary": "현금/RP(연 2.5%) 100% 방어 대기",
       "positions": {}
     },
     "longterm_core_l3": {
       "name": "③ 장기 코어 (L-3)",
       "initial_krw": 28330000.0,
-      "cash_krw": 122760.43,
-      "equity_krw": 28459800.43,
+      "cash_krw": 48516.08,
+      "equity_krw": 28417271.08,
       "initialized": true,
-      "last_rebal_month": "2026-11",
-      "holdings_summary": "KODEX 골드선물(H) 700주 + KODEX 단기채권 124주",
+      "last_rebal_month": "2026-12",
+      "holdings_summary": "KODEX 골드선물(H) 696주 + KODEX 단기채권 125주",
       "positions": {
         "GOLD": {
           "ticker": "132030.KS",
           "name": "KODEX 골드선물(H)",
-          "qty": 700,
-          "entry_price": 20200.0,
+          "qty": 696,
+          "entry_price": 20405.0,
           "last_price": 20405.0,
           "weight_target_pct": 50.0
         },
         "SHORT_BOND": {
           "ticker": "153130.KS",
           "name": "KODEX 단기채권",
-          "qty": 124,
-          "entry_price": 113275.0,
+          "qty": 125,
+          "entry_price": 113335.0,
           "last_price": 113335.0,
           "weight_target_pct": 50.0
         }
@@ -57,16 +57,16 @@
     "skh_rocket_2x": {
       "name": "④ 하이닉스 2배 로켓",
       "initial_krw": 15010000.0,
-      "cash_krw": 15017198.03,
-      "equity_krw": 15017198.03,
+      "cash_krw": 15018226.61,
+      "equity_krw": 15018226.61,
       "mode": "SAFE_RP",
-      "last_skh_close": 1237000.0,
-      "last_eval_date": "2026-11-30",
+      "last_skh_close": 1110000.0,
+      "last_eval_date": "2026-12-01",
       "holdings_summary": "단기채/RP(연 2.5%) 100% 안전 대피"
     }
   },
-  "last_updated_kst": "2026-11-30 16:59:20 KST",
-  "cum_return_pct": 0.1506,
-  "cum_pnl_krw": 150584.0,
-  "drawdown_pct": 0.0
+  "last_updated_kst": "2026-12-01 05:23:18 KST",
+  "cum_return_pct": 0.111,
+  "cum_pnl_krw": 111025.0,
+  "drawdown_pct": -0.0395
 }
