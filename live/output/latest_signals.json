@@ -1,6 +1,6 @@
 {
-  "generated_at_kst": "2026-12-04 03:03:21 KST",
-  "generated_at_utc": "2026-12-03 18:03:27 UTC",
+  "generated_at_kst": "2026-12-04 19:14:06 KST",
+  "generated_at_utc": "2026-12-04 10:14:10 UTC",
   "dry_run": true,
   "portfolio_version": "Master Portfolio v2 (85:15 Barbell)",
   "portfolio_weights_pct": {
@@ -18,11 +18,11 @@
         "KOSPI": {
           "status": "OK",
           "ticker": "^KS11",
-          "as_of_date": "2026-12-02",
-          "close": 5348.86,
-          "ma60": 5947.38,
-          "gap_ma60_pct": -10.06,
-          "ret_5d_pct": 13.87,
+          "as_of_date": "2026-12-04",
+          "close": 5241.55,
+          "ma60": 5898.67,
+          "gap_ma60_pct": -11.14,
+          "ret_5d_pct": 6.63,
           "above_ma60": false,
           "no_5d_crash": true,
           "regime_pass": false,
@@ -31,11 +31,11 @@
         "KOSDAQ": {
           "status": "OK",
           "ticker": "^KQ11",
-          "as_of_date": "2026-12-02",
-          "close": 732.2,
-          "ma60": 766.35,
-          "gap_ma60_pct": -4.46,
-          "ret_5d_pct": 12.54,
+          "as_of_date": "2026-12-04",
+          "close": 711.39,
+          "ma60": 763.55,
+          "gap_ma60_pct": -6.83,
+          "ret_5d_pct": 0.34,
           "above_ma60": false,
           "no_5d_crash": true,
           "regime_pass": false,
@@ -46,11 +46,31 @@
         "universe_size": 80,
         "scanned_ok": 80,
         "scan_failed": 0,
-        "latest_stock_date": "2026-12-02",
+        "latest_stock_date": "2026-12-04",
         "data_source": "yfinance live (no local fallback)"
       },
       "breakout_candidates": [],
-      "near_watchlist": [],
+      "near_watchlist": [
+        {
+          "code": "018260",
+          "name": "삼성에스디에스",
+          "market": "KOSPI",
+          "as_of_date": "2026-12-04",
+          "close": 238000,
+          "daily_ret_pct": 2.37,
+          "trading_value_bkrw": 2399.2,
+          "vol_surge_ratio": 3.45,
+          "prev_20d_high": 242500,
+          "ma20": 215550,
+          "ma60": 213462,
+          "market_regime_pass": false,
+          "missing": [
+            "시장레짐",
+            "20일신고가",
+            "양봉+3~20%"
+          ]
+        }
+      ],
       "investor_flow_note": "외국인·기관 확정 수급(>=+2.0% 및 3일 누적>0%)은 16:00 KST 이후 증권사 조건검색식에서 최종 교차 확인하세요."
     },
     "longterm_core_l3": {
@@ -63,10 +83,10 @@
           "name": "TIGER 미국나스닥100",
           "ticker": "133690.KS",
           "status": "OK",
-          "as_of_date": "2026-12-03",
-          "close": 160615.0,
-          "ma120": 180726.79,
-          "gap_ma120_pct": -11.13,
+          "as_of_date": "2026-12-04",
+          "close": 157740.0,
+          "ma120": 180420.21,
+          "gap_ma120_pct": -12.57,
           "regime": "SAFE_HAVEN",
           "base_weight_pct": 40.0,
           "target_weight_pct": 0.0
@@ -76,10 +96,10 @@
           "name": "KODEX 200",
           "ticker": "069500.KS",
           "status": "OK",
-          "as_of_date": "2026-12-03",
-          "close": 86900.0,
-          "ma120": 104533.0,
-          "gap_ma120_pct": -16.87,
+          "as_of_date": "2026-12-04",
+          "close": 82330.0,
+          "ma120": 104187.0,
+          "gap_ma120_pct": -20.98,
           "regime": "SAFE_HAVEN",
           "base_weight_pct": 30.0,
           "target_weight_pct": 0.0
@@ -89,10 +109,10 @@
           "name": "비트코인 (업비트 KRW-BTC)",
           "ticker": "KRW-BTC",
           "status": "OK",
-          "as_of_date": "2026-12-03",
-          "close": 71834000.0,
-          "ma120": 102298725.0,
-          "gap_ma120_pct": -29.78,
+          "as_of_date": "2026-12-04",
+          "close": 68791000.0,
+          "ma120": 102112316.67,
+          "gap_ma120_pct": -32.63,
           "regime": "SAFE_HAVEN",
           "base_weight_pct": 30.0,
           "target_weight_pct": 0.0
@@ -126,15 +146,15 @@
       "status": "OK",
       "name": "SK하이닉스 2배 로켓",
       "ticker": "000660.KS",
-      "as_of_date": "2026-12-02",
-      "close": 1291000,
-      "ma20": 1168650,
-      "ma120": 1706292,
-      "spread_ma20_vs_ma120_pct": -31.51,
+      "as_of_date": "2026-12-04",
+      "close": 1253000,
+      "ma20": 1178350,
+      "ma120": 1693300,
+      "spread_ma20_vs_ma120_pct": -30.41,
       "signal": "SAFE_RP",
       "action_kr": "단기채/RP 대피 (RP / 파킹형 단기채 ETF (CD금리·KOFR))",
       "traffic_light": "RED",
-      "summary": "데드크로스 상태 (MA20 1,168,650원 <= MA120 1,706,292원, -31.51%) → 단기채/RP 전액 대피"
+      "summary": "데드크로스 상태 (MA20 1,178,350원 <= MA120 1,693,300원, -30.41%) → 단기채/RP 전액 대피"
     }
   },
   "quarterly_rebalancing": {

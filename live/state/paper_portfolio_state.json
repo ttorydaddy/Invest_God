@@ -7,7 +7,7 @@
   "day_num": 12,
   "initial_capital_krw": 100000000.0,
   "hwm_krw": 100150584.13,
-  "total_equity_krw": 100124935.68,
+  "total_equity_krw": 100041415.68,
   "buckets": {
     "crypto_short_turbo1": {
       "name": "① 단기 코인 (Turbo-1)",
@@ -31,7 +31,7 @@
       "name": "③ 장기 코어 (L-3)",
       "initial_krw": 28330000.0,
       "cash_krw": 48516.08,
-      "equity_krw": 28422271.08,
+      "equity_krw": 28338751.08,
       "initialized": true,
       "last_rebal_month": "2026-12",
       "holdings_summary": "KODEX 골드선물(H) 696주 + KODEX 단기채권 125주",
@@ -41,7 +41,7 @@
           "name": "KODEX 골드선물(H)",
           "qty": 696,
           "entry_price": 20405.0,
-          "last_price": 20405.0,
+          "last_price": 20285.0,
           "weight_target_pct": 50.0
         },
         "SHORT_BOND": {
@@ -60,13 +60,13 @@
       "cash_krw": 15021312.77,
       "equity_krw": 15021312.77,
       "mode": "SAFE_RP",
-      "last_skh_close": 1291000.0,
+      "last_skh_close": 1253000.0,
       "last_eval_date": "2026-12-04",
       "holdings_summary": "단기채/RP(연 2.5%) 100% 안전 대피"
     }
   },
-  "last_updated_kst": "2026-12-04 03:03:27 KST",
-  "cum_return_pct": 0.1249,
-  "cum_pnl_krw": 124936.0,
-  "drawdown_pct": -0.0256
+  "last_updated_kst": "2026-12-04 19:14:10 KST",
+  "cum_return_pct": 0.0414,
+  "cum_pnl_krw": 41416.0,
+  "drawdown_pct": -0.109
 }
