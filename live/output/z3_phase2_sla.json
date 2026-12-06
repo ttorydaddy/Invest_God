@@ -1,5 +1,5 @@
 {
-  "verified_at_kst": "2026-12-06 22:17:31 KST",
+  "verified_at_kst": "2026-12-07 07:45:14 KST",
   "parsed_files": {
     "config_json": "/home/runner/work/Invest_God/Invest_God/live/config.json",
     "github_workflow_yml": "/home/runner/work/Invest_God/Invest_God/.github/workflows/paper_trading_24_7.yml",
@@ -35,10 +35,10 @@
     "config_weights_sum": 1.0,
     "paper_portfolio": {
       "initial_capital_krw": 100000000.0,
-      "total_equity_krw": 100047357.35,
-      "sum_bucket_equities_krw": 100047357.35,
+      "total_equity_krw": 100050328.49,
+      "sum_bucket_equities_krw": 100050328.49,
       "min_bucket_cash_krw": 48516.08,
-      "day_num": 14,
+      "day_num": 15,
       "dry_run": true
     }
   },
