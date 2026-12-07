@@ -1,6 +1,6 @@
 {
-  "generated_at_kst": "2026-12-08 05:53:01 KST",
-  "generated_at_utc": "2026-12-07 20:53:05 UTC",
+  "generated_at_kst": "2026-12-08 06:46:40 KST",
+  "generated_at_utc": "2026-12-07 21:46:48 UTC",
   "dry_run": true,
   "portfolio_version": "Master Portfolio v2 (85:15 Barbell)",
   "portfolio_weights_pct": {
@@ -46,7 +46,7 @@
         "universe_size": 80,
         "scanned_ok": 80,
         "scan_failed": 0,
-        "latest_stock_date": "2026-12-04",
+        "latest_stock_date": "2026-12-07",
         "data_source": "yfinance live (no local fallback)"
       },
       "breakout_candidates": [],
@@ -55,19 +55,36 @@
           "code": "018260",
           "name": "삼성에스디에스",
           "market": "KOSPI",
-          "as_of_date": "2026-12-04",
-          "close": 238000,
-          "daily_ret_pct": 2.37,
-          "trading_value_bkrw": 2425.6,
-          "vol_surge_ratio": 3.49,
-          "prev_20d_high": 242500,
-          "ma20": 215550,
-          "ma60": 213462,
+          "as_of_date": "2026-12-07",
+          "close": 262000,
+          "daily_ret_pct": 10.08,
+          "trading_value_bkrw": 3614.5,
+          "vol_surge_ratio": 4.72,
+          "prev_20d_high": 267500,
+          "ma20": 217825,
+          "ma60": 213995,
           "market_regime_pass": false,
           "missing": [
             "시장레짐",
-            "20일신고가",
-            "양봉+3~20%"
+            "20일신고가"
+          ]
+        },
+        {
+          "code": "011200",
+          "name": "HMM",
+          "market": "KOSPI",
+          "as_of_date": "2026-12-07",
+          "close": 24500,
+          "daily_ret_pct": 4.93,
+          "trading_value_bkrw": 553.6,
+          "vol_surge_ratio": 2.15,
+          "prev_20d_high": 23650,
+          "ma20": 22185,
+          "ma60": 22023,
+          "market_regime_pass": false,
+          "missing": [
+            "시장레짐",
+            "거래대금2.5x"
           ]
         }
       ],
@@ -110,9 +127,9 @@
           "ticker": "KRW-BTC",
           "status": "OK",
           "as_of_date": "2026-12-07",
-          "close": 64375000.0,
-          "ma120": 101341616.67,
-          "gap_ma120_pct": -36.48,
+          "close": 64391000.0,
+          "ma120": 101341750.0,
+          "gap_ma120_pct": -36.46,
           "regime": "SAFE_HAVEN",
           "base_weight_pct": 30.0,
           "target_weight_pct": 0.0
@@ -146,15 +163,15 @@
       "status": "OK",
       "name": "SK하이닉스 2배 로켓",
       "ticker": "000660.KS",
-      "as_of_date": "2026-12-04",
-      "close": 1253000,
-      "ma20": 1178350,
-      "ma120": 1693300,
-      "spread_ma20_vs_ma120_pct": -30.41,
+      "as_of_date": "2026-12-07",
+      "close": 1234000,
+      "ma20": 1183250,
+      "ma120": 1685667,
+      "spread_ma20_vs_ma120_pct": -29.81,
       "signal": "SAFE_RP",
       "action_kr": "단기채/RP 대피 (RP / 파킹형 단기채 ETF (CD금리·KOFR))",
       "traffic_light": "RED",
-      "summary": "데드크로스 상태 (MA20 1,178,350원 <= MA120 1,693,300원, -30.41%) → 단기채/RP 전액 대피"
+      "summary": "데드크로스 상태 (MA20 1,183,250원 <= MA120 1,685,667원, -29.81%) → 단기채/RP 전액 대피"
     }
   },
   "quarterly_rebalancing": {
