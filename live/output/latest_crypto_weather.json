@@ -1,17 +1,17 @@
 {
-  "generated_at_kst": "2026-12-12 09:39:13 KST",
+  "generated_at_kst": "2026-12-12 14:46:07 KST",
   "disclaimer": "참고용 공개 수급 지표 — 자동매매 룰(Turbo-1/D-3/L-3/로켓)에 일절 미개입",
   "stablecoin_mcap": {
     "status": "OK",
-    "as_of_date": "2026-12-11",
-    "mcap_billion_usd": 282.34,
-    "chg_7d_pct": 0.38,
-    "chg_30d_pct": -2.63,
-    "chg_7d_billion_usd": 1.08,
-    "chg_30d_billion_usd": -7.62,
+    "as_of_date": "2026-12-12",
+    "mcap_billion_usd": 282.62,
+    "chg_7d_pct": 0.7,
+    "chg_30d_pct": -2.4,
+    "chg_7d_billion_usd": 1.95,
+    "chg_30d_billion_usd": -6.95,
     "traffic_light": "RED",
     "label": "유동성 이탈 🔴",
-    "comment_kr": "스테이블코인 시총이 7일 +1.08B$ / 30일 -7.62B$ 감소하며 시장 유동성이 빠져나가는 중입니다."
+    "comment_kr": "스테이블코인 시총이 7일 +1.95B$ / 30일 -6.95B$ 감소하며 시장 유동성이 빠져나가는 중입니다."
   },
   "ibit_etf": {
     "status": "OK",
