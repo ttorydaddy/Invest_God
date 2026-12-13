@@ -1,17 +1,17 @@
 {
-  "generated_at_kst": "2026-12-13 09:00:00 KST",
+  "generated_at_kst": "2026-12-13 22:13:16 KST",
   "disclaimer": "참고용 공개 수급 지표 — 자동매매 룰(Turbo-1/D-3/L-3/로켓)에 일절 미개입",
   "stablecoin_mcap": {
     "status": "OK",
-    "as_of_date": "2026-12-12",
-    "mcap_billion_usd": 282.65,
-    "chg_7d_pct": 0.71,
-    "chg_30d_pct": -2.39,
-    "chg_7d_billion_usd": 1.98,
-    "chg_30d_billion_usd": -6.92,
+    "as_of_date": "2026-12-13",
+    "mcap_billion_usd": 282.89,
+    "chg_7d_pct": 1.07,
+    "chg_30d_pct": -2.01,
+    "chg_7d_billion_usd": 2.99,
+    "chg_30d_billion_usd": -5.81,
     "traffic_light": "RED",
     "label": "유동성 이탈 🔴",
-    "comment_kr": "스테이블코인 시총이 7일 +1.98B$ / 30일 -6.92B$ 감소하며 시장 유동성이 빠져나가는 중입니다."
+    "comment_kr": "스테이블코인 시총이 7일 +2.99B$ / 30일 -5.81B$ 감소하며 시장 유동성이 빠져나가는 중입니다."
   },
   "ibit_etf": {
     "status": "OK",
@@ -29,14 +29,14 @@
   },
   "fear_and_greed": {
     "status": "OK",
-    "as_of_date": "2026-12-12",
+    "as_of_date": "2026-12-13",
     "score": 7,
-    "score_7d_ago": 8,
-    "diff_7d": -1,
+    "score_7d_ago": 6,
+    "diff_7d": 1,
     "grade_kr": "극단적 공포",
     "raw_classification": "Extreme Fear",
     "traffic_light": "RED",
     "label": "극단적 공포 (7점)",
-    "comment_kr": "공포·탐욕 7점(극단적 공포, 7일 대비 -1p) — 시장 투심 극도 위축 구간입니다."
+    "comment_kr": "공포·탐욕 7점(극단적 공포, 7일 대비 +1p) — 시장 투심 극도 위축 구간입니다."
   }
 }
