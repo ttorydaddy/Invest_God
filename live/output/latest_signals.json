@@ -1,6 +1,6 @@
 {
-  "generated_at_kst": "2026-12-12 14:46:01 KST",
-  "generated_at_utc": "2026-12-12 05:46:06 UTC",
+  "generated_at_kst": "2026-12-13 08:59:52 KST",
+  "generated_at_utc": "2026-12-12 23:59:58 UTC",
   "dry_run": true,
   "portfolio_version": "Master Portfolio v2 (85:15 Barbell)",
   "portfolio_weights_pct": {
@@ -90,9 +90,9 @@
           "ticker": "KRW-BTC",
           "status": "OK",
           "as_of_date": "2026-12-12",
-          "close": 64415000.0,
-          "ma120": 100301650.0,
-          "gap_ma120_pct": -35.78,
+          "close": 64389000.0,
+          "ma120": 100301433.33,
+          "gap_ma120_pct": -35.8,
           "regime": "SAFE_HAVEN",
           "base_weight_pct": 30.0,
           "target_weight_pct": 0.0
@@ -138,12 +138,12 @@
     }
   },
   "quarterly_rebalancing": {
-    "as_of_date_kst": "2026-12-12",
+    "as_of_date_kst": "2026-12-13",
     "is_rebalance_alert": false,
     "next_quarter_start": "2027-01-01",
-    "days_until_next_quarter": 20,
+    "days_until_next_quarter": 19,
     "is_l3_month_end_window": false,
-    "days_to_month_end": 19,
+    "days_to_month_end": 18,
     "target_split": "본진 85.0% (단기 28.33% / 중기 28.33% / 장기 28.33%) : 로켓 15.0%",
     "checklist": [
       "총 평가자산(단기 코인 + 중기 KRX + 장기 코어 + 로켓) 합산",
