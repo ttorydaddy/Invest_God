@@ -3,11 +3,11 @@
   "dry_run": true,
   "trial_days": 30,
   "start_date": "2026-11-23",
-  "last_updated_date": "2026-12-14",
-  "day_num": 22,
+  "last_updated_date": "2026-12-15",
+  "day_num": 23,
   "initial_capital_krw": 100000000.0,
   "hwm_krw": 100613966.38,
-  "total_equity_krw": 100285542.15,
+  "total_equity_krw": 100252109.91,
   "buckets": {
     "crypto_short_turbo1": {
       "name": "① 단기 코인 (Turbo-1)",
@@ -20,10 +20,10 @@
     "krx_medium_d3": {
       "name": "② 중기 KRX (D-3)",
       "initial_krw": 28330000.0,
-      "cash_krw": 28370776.55,
-      "equity_krw": 28370776.55,
-      "last_interest_date": "2026-12-14",
-      "last_action_date": "2026-12-14",
+      "cash_krw": 28372719.75,
+      "equity_krw": 28372719.75,
+      "last_interest_date": "2026-12-15",
+      "last_action_date": "2026-12-15",
       "holdings_summary": "현금/RP(연 2.5%) 100% 방어 대기",
       "positions": {}
     },
@@ -31,7 +31,7 @@
       "name": "③ 장기 코어 (L-3)",
       "initial_krw": 28330000.0,
       "cash_krw": 48516.08,
-      "equity_krw": 28553161.08,
+      "equity_krw": 28516756.08,
       "initialized": true,
       "last_rebal_month": "2026-12",
       "holdings_summary": "KODEX 골드선물(H) 696주 + KODEX 단기채권 125주",
@@ -41,7 +41,7 @@
           "name": "KODEX 골드선물(H)",
           "qty": 696,
           "entry_price": 20405.0,
-          "last_price": 20620.0,
+          "last_price": 20565.0,
           "weight_target_pct": 50.0
         },
         "SHORT_BOND": {
@@ -49,7 +49,7 @@
           "name": "KODEX 단기채권",
           "qty": 125,
           "entry_price": 113335.0,
-          "last_price": 113225.0,
+          "last_price": 113240.0,
           "weight_target_pct": 50.0
         }
       }
@@ -57,16 +57,16 @@
     "skh_rocket_2x": {
       "name": "④ 하이닉스 2배 로켓",
       "initial_krw": 15010000.0,
-      "cash_krw": 15031604.52,
-      "equity_krw": 15031604.52,
+      "cash_krw": 15032634.08,
+      "equity_krw": 15032634.08,
       "mode": "SAFE_RP",
-      "last_skh_close": 1188000.0,
-      "last_eval_date": "2026-12-14",
+      "last_skh_close": 1131000.0,
+      "last_eval_date": "2026-12-15",
       "holdings_summary": "단기채/RP(연 2.5%) 100% 안전 대피"
     }
   },
-  "last_updated_kst": "2026-12-14 15:21:20 KST",
-  "cum_return_pct": 0.2855,
-  "cum_pnl_krw": 285542.0,
-  "drawdown_pct": -0.3264
+  "last_updated_kst": "2026-12-15 12:51:38 KST",
+  "cum_return_pct": 0.2521,
+  "cum_pnl_krw": 252110.0,
+  "drawdown_pct": -0.3596
 }

@@ -1,42 +1,42 @@
 {
-  "generated_at_kst": "2026-12-14 15:21:21 KST",
+  "generated_at_kst": "2026-12-15 12:51:40 KST",
   "disclaimer": "참고용 공개 수급 지표 — 자동매매 룰(Turbo-1/D-3/L-3/로켓)에 일절 미개입",
   "stablecoin_mcap": {
     "status": "OK",
-    "as_of_date": "2026-12-14",
-    "mcap_billion_usd": 282.86,
-    "chg_7d_pct": 0.89,
-    "chg_30d_pct": -1.77,
-    "chg_7d_billion_usd": 2.48,
-    "chg_30d_billion_usd": -5.1,
+    "as_of_date": "2026-12-15",
+    "mcap_billion_usd": 282.62,
+    "chg_7d_pct": 0.52,
+    "chg_30d_pct": -1.87,
+    "chg_7d_billion_usd": 1.47,
+    "chg_30d_billion_usd": -5.39,
     "traffic_light": "RED",
     "label": "유동성 이탈 🔴",
-    "comment_kr": "스테이블코인 시총이 7일 +2.48B$ / 30일 -5.10B$ 감소하며 시장 유동성이 빠져나가는 중입니다."
+    "comment_kr": "스테이블코인 시총이 7일 +1.47B$ / 30일 -5.39B$ 감소하며 시장 유동성이 빠져나가는 중입니다."
   },
   "ibit_etf": {
     "status": "OK",
     "ticker": "IBIT",
-    "as_of_date": "2026-12-11",
-    "close_usd": 26.28,
-    "ma20_usd": 32.25,
-    "gap_ma20_pct": -18.5,
-    "ret_5d_pct": -4.61,
-    "avg_dvol_5d_billion_usd": 2.57,
-    "vol_ratio_5d_vs_20d": 0.96,
+    "as_of_date": "2026-12-14",
+    "close_usd": 26.3,
+    "ma20_usd": 31.61,
+    "gap_ma20_pct": -16.81,
+    "ret_5d_pct": -2.45,
+    "avg_dvol_5d_billion_usd": 2.09,
+    "vol_ratio_5d_vs_20d": 0.79,
     "traffic_light": "RED",
     "label": "기관 약세 🔴",
-    "comment_kr": "IBIT가 20일선(-18.50%) 아래로 밀리며 최근 5일 -4.61% 약세 흐름입니다."
+    "comment_kr": "IBIT가 20일선(-16.81%) 아래로 밀리며 최근 5일 -2.45% 약세 흐름입니다."
   },
   "fear_and_greed": {
     "status": "OK",
-    "as_of_date": "2026-12-14",
-    "score": 6,
-    "score_7d_ago": 7,
-    "diff_7d": -1,
+    "as_of_date": "2026-12-15",
+    "score": 5,
+    "score_7d_ago": 5,
+    "diff_7d": 0,
     "grade_kr": "극단적 공포",
     "raw_classification": "Extreme Fear",
     "traffic_light": "RED",
-    "label": "극단적 공포 (6점)",
-    "comment_kr": "공포·탐욕 6점(극단적 공포, 7일 대비 -1p) — 시장 투심 극도 위축 구간입니다."
+    "label": "극단적 공포 (5점)",
+    "comment_kr": "공포·탐욕 5점(극단적 공포, 7일 대비 +0p) — 시장 투심 극도 위축 구간입니다."
   }
 }
