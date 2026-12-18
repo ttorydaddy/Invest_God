@@ -1,6 +1,6 @@
 {
-  "generated_at_kst": "2026-12-18 23:04:42 KST",
-  "generated_at_utc": "2026-12-18 14:04:45 UTC",
+  "generated_at_kst": "2026-12-18 23:56:19 KST",
+  "generated_at_utc": "2026-12-18 14:56:24 UTC",
   "dry_run": true,
   "portfolio_version": "Master Portfolio v2 (85:15 Barbell)",
   "portfolio_weights_pct": {
@@ -52,31 +52,14 @@
       "breakout_candidates": [],
       "near_watchlist": [
         {
-          "code": "012330",
-          "name": "현대모비스",
-          "market": "KOSPI",
-          "as_of_date": "2026-12-18",
-          "close": 412000,
-          "daily_ret_pct": 5.64,
-          "trading_value_bkrw": 3216.2,
-          "vol_surge_ratio": 2.65,
-          "prev_20d_high": 401500,
-          "ma20": 360425,
-          "ma60": 355733,
-          "market_regime_pass": false,
-          "missing": [
-            "시장레짐"
-          ]
-        },
-        {
           "code": "086280",
           "name": "현대글로비스",
           "market": "KOSPI",
           "as_of_date": "2026-12-18",
           "close": 222500,
           "daily_ret_pct": 2.77,
-          "trading_value_bkrw": 700.7,
-          "vol_surge_ratio": 2.51,
+          "trading_value_bkrw": 869.3,
+          "vol_surge_ratio": 3.11,
           "prev_20d_high": 226000,
           "ma20": 210065,
           "ma60": 198840,
@@ -85,6 +68,23 @@
             "시장레짐",
             "20일신고가",
             "양봉+3~20%"
+          ]
+        },
+        {
+          "code": "012330",
+          "name": "현대모비스",
+          "market": "KOSPI",
+          "as_of_date": "2026-12-18",
+          "close": 412000,
+          "daily_ret_pct": 5.64,
+          "trading_value_bkrw": 3551.2,
+          "vol_surge_ratio": 2.92,
+          "prev_20d_high": 401500,
+          "ma20": 360425,
+          "ma60": 355733,
+          "market_regime_pass": false,
+          "missing": [
+            "시장레짐"
           ]
         },
         {
@@ -146,9 +146,9 @@
           "ticker": "KRW-BTC",
           "status": "OK",
           "as_of_date": "2026-12-18",
-          "close": 60093000.0,
-          "ma120": 98729333.33,
-          "gap_ma120_pct": -39.13,
+          "close": 60881000.0,
+          "ma120": 98735900.0,
+          "gap_ma120_pct": -38.34,
           "regime": "SAFE_HAVEN",
           "base_weight_pct": 30.0,
           "target_weight_pct": 0.0
