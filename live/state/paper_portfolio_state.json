@@ -3,11 +3,11 @@
   "dry_run": true,
   "trial_days": 30,
   "start_date": "2026-11-23",
-  "last_updated_date": "2026-12-18",
-  "day_num": 26,
+  "last_updated_date": "2026-12-19",
+  "day_num": 27,
   "initial_capital_krw": 100000000.0,
   "hwm_krw": 100613966.38,
-  "total_equity_krw": 100157794.42,
+  "total_equity_krw": 100160768.0,
   "buckets": {
     "crypto_short_turbo1": {
       "name": "① 단기 코인 (Turbo-1)",
@@ -20,10 +20,10 @@
     "krx_medium_d3": {
       "name": "② 중기 KRX (D-3)",
       "initial_krw": 28330000.0,
-      "cash_krw": 28378550.16,
-      "equity_krw": 28378550.16,
-      "last_interest_date": "2026-12-18",
-      "last_action_date": "2026-12-18",
+      "cash_krw": 28380493.9,
+      "equity_krw": 28380493.9,
+      "last_interest_date": "2026-12-19",
+      "last_action_date": "2026-12-19",
       "holdings_summary": "현금/RP(연 2.5%) 100% 방어 대기",
       "positions": {}
     },
@@ -57,16 +57,16 @@
     "skh_rocket_2x": {
       "name": "④ 하이닉스 2배 로켓",
       "initial_krw": 15010000.0,
-      "cash_krw": 15035723.18,
-      "equity_krw": 15035723.18,
+      "cash_krw": 15036753.02,
+      "equity_krw": 15036753.02,
       "mode": "SAFE_RP",
-      "last_skh_close": 1225000.0,
-      "last_eval_date": "2026-12-18",
+      "last_skh_close": 1224000.0,
+      "last_eval_date": "2026-12-19",
       "holdings_summary": "단기채/RP(연 2.5%) 100% 안전 대피"
     }
   },
-  "last_updated_kst": "2026-12-18 23:56:24 KST",
-  "cum_return_pct": 0.1578,
-  "cum_pnl_krw": 157794.0,
-  "drawdown_pct": -0.4534
+  "last_updated_kst": "2026-12-19 05:28:44 KST",
+  "cum_return_pct": 0.1608,
+  "cum_pnl_krw": 160768.0,
+  "drawdown_pct": -0.4504
 }

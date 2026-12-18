@@ -1,31 +1,31 @@
 {
-  "generated_at_kst": "2026-12-18 23:56:25 KST",
+  "generated_at_kst": "2026-12-19 05:28:45 KST",
   "disclaimer": "참고용 공개 수급 지표 — 자동매매 룰(Turbo-1/D-3/L-3/로켓)에 일절 미개입",
   "stablecoin_mcap": {
     "status": "OK",
     "as_of_date": "2026-12-18",
-    "mcap_billion_usd": 282.43,
-    "chg_7d_pct": 0.03,
-    "chg_30d_pct": -1.65,
-    "chg_7d_billion_usd": 0.09,
-    "chg_30d_billion_usd": -4.73,
+    "mcap_billion_usd": 282.49,
+    "chg_7d_pct": 0.05,
+    "chg_30d_pct": -1.63,
+    "chg_7d_billion_usd": 0.15,
+    "chg_30d_billion_usd": -4.67,
     "traffic_light": "RED",
     "label": "유동성 이탈 🔴",
-    "comment_kr": "스테이블코인 시총이 7일 +0.09B$ / 30일 -4.73B$ 감소하며 시장 유동성이 빠져나가는 중입니다."
+    "comment_kr": "스테이블코인 시총이 7일 +0.15B$ / 30일 -4.67B$ 감소하며 시장 유동성이 빠져나가는 중입니다."
   },
   "ibit_etf": {
     "status": "OK",
     "ticker": "IBIT",
     "as_of_date": "2026-12-18",
-    "close_usd": 25.27,
-    "ma20_usd": 29.53,
-    "gap_ma20_pct": -14.43,
-    "ret_5d_pct": -3.84,
-    "avg_dvol_5d_billion_usd": 1.35,
-    "vol_ratio_5d_vs_20d": 0.54,
+    "close_usd": 25.83,
+    "ma20_usd": 29.56,
+    "gap_ma20_pct": -12.64,
+    "ret_5d_pct": -1.73,
+    "avg_dvol_5d_billion_usd": 1.52,
+    "vol_ratio_5d_vs_20d": 0.6,
     "traffic_light": "RED",
     "label": "기관 약세 🔴",
-    "comment_kr": "IBIT가 20일선(-14.43%) 아래로 밀리며 최근 5일 -3.84% 약세 흐름입니다."
+    "comment_kr": "IBIT가 20일선(-12.64%) 아래로 밀리며 최근 5일 -1.73% 약세 흐름입니다."
   },
   "fear_and_greed": {
     "status": "OK",
