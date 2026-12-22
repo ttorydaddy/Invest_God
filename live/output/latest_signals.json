@@ -1,6 +1,6 @@
 {
-  "generated_at_kst": "2026-12-22 11:04:07 KST",
-  "generated_at_utc": "2026-12-22 02:04:16 UTC",
+  "generated_at_kst": "2026-12-22 20:24:06 KST",
+  "generated_at_utc": "2026-12-22 11:24:11 UTC",
   "dry_run": true,
   "portfolio_version": "Master Portfolio v2 (85:15 Barbell)",
   "portfolio_weights_pct": {
@@ -12,17 +12,17 @@
   "buckets": {
     "krx_medium_d3": {
       "strategy_id": "KRX-MEDIUM-D3",
-      "traffic_light": "YELLOW",
-      "summary": "KOSDAQ만 상승 레짐 (돌파 후보 0종목)",
+      "traffic_light": "RED",
+      "summary": "코스피·코스닥 모두 하락/경계 레짐 — 신규 진입 중단 (기존 종목 손절·트레일링만 관리)",
       "market_regime": {
         "KOSPI": {
           "status": "OK",
           "ticker": "^KS11",
           "as_of_date": "2026-12-22",
-          "close": 5217.86,
-          "ma60": 5587.28,
-          "gap_ma60_pct": -6.61,
-          "ret_5d_pct": 1.69,
+          "close": 5173.41,
+          "ma60": 5556.69,
+          "gap_ma60_pct": -6.9,
+          "ret_5d_pct": 3.26,
           "above_ma60": false,
           "no_5d_crash": true,
           "regime_pass": false,
@@ -32,14 +32,14 @@
           "status": "OK",
           "ticker": "^KQ11",
           "as_of_date": "2026-12-22",
-          "close": 751.4,
-          "ma60": 746.83,
-          "gap_ma60_pct": 0.61,
-          "ret_5d_pct": 2.35,
-          "above_ma60": true,
+          "close": 744.27,
+          "ma60": 745.29,
+          "gap_ma60_pct": -0.14,
+          "ret_5d_pct": 0.51,
+          "above_ma60": false,
           "no_5d_crash": true,
-          "regime_pass": true,
-          "signal": "RISK_ON"
+          "regime_pass": false,
+          "signal": "REST_DEFENSE"
         }
       },
       "live_scan_stats": {
@@ -64,9 +64,9 @@
           "ticker": "133690.KS",
           "status": "OK",
           "as_of_date": "2026-12-22",
-          "close": 164920.0,
-          "ma120": 175898.5,
-          "gap_ma120_pct": -6.24,
+          "close": 164390.0,
+          "ma120": 175894.08,
+          "gap_ma120_pct": -6.54,
           "regime": "SAFE_HAVEN",
           "base_weight_pct": 40.0,
           "target_weight_pct": 0.0
@@ -77,9 +77,9 @@
           "ticker": "069500.KS",
           "status": "OK",
           "as_of_date": "2026-12-22",
-          "close": 81085.0,
-          "ma120": 98261.21,
-          "gap_ma120_pct": -17.48,
+          "close": 80160.0,
+          "ma120": 98253.5,
+          "gap_ma120_pct": -18.42,
           "regime": "SAFE_HAVEN",
           "base_weight_pct": 30.0,
           "target_weight_pct": 0.0
@@ -90,9 +90,9 @@
           "ticker": "KRW-BTC",
           "status": "OK",
           "as_of_date": "2026-12-22",
-          "close": 61169000.0,
-          "ma120": 97251425.0,
-          "gap_ma120_pct": -37.1,
+          "close": 61622000.0,
+          "ma120": 97255200.0,
+          "gap_ma120_pct": -36.64,
           "regime": "SAFE_HAVEN",
           "base_weight_pct": 30.0,
           "target_weight_pct": 0.0
@@ -127,14 +127,14 @@
       "name": "SK하이닉스 2배 로켓",
       "ticker": "000660.KS",
       "as_of_date": "2026-12-22",
-      "close": 1200000,
-      "ma20": 1207750,
-      "ma120": 1555642,
-      "spread_ma20_vs_ma120_pct": -22.36,
+      "close": 1182000,
+      "ma20": 1206850,
+      "ma120": 1555492,
+      "spread_ma20_vs_ma120_pct": -22.41,
       "signal": "SAFE_RP",
       "action_kr": "단기채/RP 대피 (RP / 파킹형 단기채 ETF (CD금리·KOFR))",
       "traffic_light": "RED",
-      "summary": "데드크로스 상태 (MA20 1,207,750원 <= MA120 1,555,642원, -22.36%) → 단기채/RP 전액 대피"
+      "summary": "데드크로스 상태 (MA20 1,206,850원 <= MA120 1,555,492원, -22.41%) → 단기채/RP 전액 대피"
     }
   },
   "quarterly_rebalancing": {
