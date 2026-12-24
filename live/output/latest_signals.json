@@ -1,6 +1,6 @@
 {
-  "generated_at_kst": "2026-12-24 23:56:54 KST",
-  "generated_at_utc": "2026-12-24 14:56:58 UTC",
+  "generated_at_kst": "2026-12-25 03:39:38 KST",
+  "generated_at_utc": "2026-12-24 18:39:43 UTC",
   "dry_run": true,
   "portfolio_version": "Master Portfolio v2 (85:15 Barbell)",
   "portfolio_weights_pct": {
@@ -18,11 +18,11 @@
         "KOSPI": {
           "status": "OK",
           "ticker": "^KS11",
-          "as_of_date": "2026-12-24",
-          "close": 5246.43,
-          "ma60": 5501.85,
-          "gap_ma60_pct": -4.64,
-          "ret_5d_pct": 1.8,
+          "as_of_date": "2026-12-23",
+          "close": 5223.44,
+          "ma60": 5528.92,
+          "gap_ma60_pct": -5.53,
+          "ret_5d_pct": 3.65,
           "above_ma60": false,
           "no_5d_crash": true,
           "regime_pass": false,
@@ -31,11 +31,11 @@
         "KOSDAQ": {
           "status": "OK",
           "ticker": "^KQ11",
-          "as_of_date": "2026-12-24",
-          "close": 737.23,
-          "ma60": 741.65,
-          "gap_ma60_pct": -0.6,
-          "ret_5d_pct": -0.84,
+          "as_of_date": "2026-12-23",
+          "close": 740.53,
+          "ma60": 743.53,
+          "gap_ma60_pct": -0.4,
+          "ret_5d_pct": 1.09,
           "above_ma60": false,
           "no_5d_crash": true,
           "regime_pass": false,
@@ -46,11 +46,48 @@
         "universe_size": 80,
         "scanned_ok": 80,
         "scan_failed": 0,
-        "latest_stock_date": "2026-12-24",
+        "latest_stock_date": "2026-12-23",
         "data_source": "yfinance live (no local fallback)"
       },
       "breakout_candidates": [],
-      "near_watchlist": [],
+      "near_watchlist": [
+        {
+          "code": "010130",
+          "name": "고려아연",
+          "market": "KOSPI",
+          "as_of_date": "2026-12-23",
+          "close": 1070000,
+          "daily_ret_pct": 9.18,
+          "trading_value_bkrw": 618.4,
+          "vol_surge_ratio": 3.72,
+          "prev_20d_high": 1030000,
+          "ma20": 934000,
+          "ma60": 923500,
+          "market_regime_pass": false,
+          "missing": [
+            "시장레짐",
+            "양봉+3~20%"
+          ]
+        },
+        {
+          "code": "140410",
+          "name": "메지온",
+          "market": "KOSDAQ",
+          "as_of_date": "2026-12-23",
+          "close": 73500,
+          "daily_ret_pct": 10.53,
+          "trading_value_bkrw": 291.5,
+          "vol_surge_ratio": 2.46,
+          "prev_20d_high": 69000,
+          "ma20": 64935,
+          "ma60": 62825,
+          "market_regime_pass": false,
+          "missing": [
+            "시장레짐",
+            "거래대금2.5x"
+          ]
+        }
+      ],
       "investor_flow_note": "외국인·기관 확정 수급(>=+2.0% 및 3일 누적>0%)은 16:00 KST 이후 증권사 조건검색식에서 최종 교차 확인하세요."
     },
     "longterm_core_l3": {
@@ -90,9 +127,9 @@
           "ticker": "KRW-BTC",
           "status": "OK",
           "as_of_date": "2026-12-24",
-          "close": 65980000.0,
-          "ma120": 96536425.0,
-          "gap_ma120_pct": -31.65,
+          "close": 65482000.0,
+          "ma120": 96532275.0,
+          "gap_ma120_pct": -32.17,
           "regime": "SAFE_HAVEN",
           "base_weight_pct": 30.0,
           "target_weight_pct": 0.0
@@ -126,24 +163,24 @@
       "status": "OK",
       "name": "SK하이닉스 2배 로켓",
       "ticker": "000660.KS",
-      "as_of_date": "2026-12-24",
-      "close": 1178000,
-      "ma20": 1220450,
-      "ma120": 1531700,
-      "spread_ma20_vs_ma120_pct": -20.32,
+      "as_of_date": "2026-12-23",
+      "close": 1177000,
+      "ma20": 1214200,
+      "ma120": 1543217,
+      "spread_ma20_vs_ma120_pct": -21.32,
       "signal": "SAFE_RP",
       "action_kr": "단기채/RP 대피 (RP / 파킹형 단기채 ETF (CD금리·KOFR))",
       "traffic_light": "RED",
-      "summary": "데드크로스 상태 (MA20 1,220,450원 <= MA120 1,531,700원, -20.32%) → 단기채/RP 전액 대피"
+      "summary": "데드크로스 상태 (MA20 1,214,200원 <= MA120 1,543,217원, -21.32%) → 단기채/RP 전액 대피"
     }
   },
   "quarterly_rebalancing": {
-    "as_of_date_kst": "2026-12-24",
+    "as_of_date_kst": "2026-12-25",
     "is_rebalance_alert": false,
     "next_quarter_start": "2027-01-01",
-    "days_until_next_quarter": 8,
+    "days_until_next_quarter": 7,
     "is_l3_month_end_window": false,
-    "days_to_month_end": 7,
+    "days_to_month_end": 6,
     "target_split": "본진 85.0% (단기 28.33% / 중기 28.33% / 장기 28.33%) : 로켓 15.0%",
     "checklist": [
       "총 평가자산(단기 코인 + 중기 KRX + 장기 코어 + 로켓) 합산",
