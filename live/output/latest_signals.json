@@ -1,6 +1,6 @@
 {
-  "generated_at_kst": "2026-12-27 08:38:39 KST",
-  "generated_at_utc": "2026-12-26 23:38:42 UTC",
+  "generated_at_kst": "2026-12-27 14:30:47 KST",
+  "generated_at_utc": "2026-12-27 05:30:51 UTC",
   "dry_run": true,
   "portfolio_version": "Master Portfolio v2 (85:15 Barbell)",
   "portfolio_weights_pct": {
@@ -89,10 +89,10 @@
           "name": "비트코인 (업비트 KRW-BTC)",
           "ticker": "KRW-BTC",
           "status": "OK",
-          "as_of_date": "2026-12-26",
-          "close": 66607000.0,
-          "ma120": 95830558.33,
-          "gap_ma120_pct": -30.5,
+          "as_of_date": "2026-12-27",
+          "close": 66477000.0,
+          "ma120": 95478050.0,
+          "gap_ma120_pct": -30.37,
           "regime": "SAFE_HAVEN",
           "base_weight_pct": 30.0,
           "target_weight_pct": 0.0
