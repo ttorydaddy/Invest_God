@@ -1,5 +1,5 @@
 {
-  "generated_at_kst": "2026-12-29 11:55:35 KST",
+  "generated_at_kst": "2026-12-29 21:20:09 KST",
   "disclaimer": "참고용 공개 수급 지표 — 자동매매 룰(Turbo-1/D-3/L-3/로켓)에 일절 미개입",
   "stablecoin_mcap": {
     "status": "OK",
@@ -7,7 +7,7 @@
     "mcap_billion_usd": 281.17,
     "chg_7d_pct": -0.05,
     "chg_30d_pct": -0.48,
-    "chg_7d_billion_usd": -0.14,
+    "chg_7d_billion_usd": -0.13,
     "chg_30d_billion_usd": -1.35,
     "traffic_light": "YELLOW",
     "label": "보합 🟡",
