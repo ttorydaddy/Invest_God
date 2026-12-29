@@ -60,12 +60,12 @@
       "cash_krw": 15048085.98,
       "equity_krw": 15048085.98,
       "mode": "SAFE_RP",
-      "last_skh_close": 1134000.0,
+      "last_skh_close": 1157000.0,
       "last_eval_date": "2026-12-30",
       "holdings_summary": "단기채/RP(연 2.5%) 100% 안전 대피"
     }
   },
-  "last_updated_kst": "2026-12-30 00:52:29 KST",
+  "last_updated_kst": "2026-12-30 07:09:54 KST",
   "cum_return_pct": -0.4531,
   "cum_pnl_krw": -453064.0,
   "drawdown_pct": -1.0605
