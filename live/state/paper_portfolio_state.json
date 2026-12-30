@@ -7,7 +7,7 @@
   "day_num": 39,
   "initial_capital_krw": 100000000.0,
   "hwm_krw": 100613966.38,
-  "total_equity_krw": 99365041.46,
+  "total_equity_krw": 99247741.46,
   "buckets": {
     "crypto_short_turbo1": {
       "name": "① 단기 코인 (Turbo-1)",
@@ -21,7 +21,7 @@
       "name": "② 중기 KRX (D-3)",
       "initial_krw": 28330000.0,
       "cash_krw": 22737753.71,
-      "equity_krw": 28388853.71,
+      "equity_krw": 28271553.71,
       "last_interest_date": "2026-12-31",
       "last_action_date": "2026-12-31",
       "holdings_summary": "보유: 메지온(69주)",
@@ -31,7 +31,7 @@
           "yf_ticker": "140410.KQ",
           "qty": 69,
           "entry_price": 81900.0,
-          "last_price": 81900.0,
+          "last_price": 80200.0,
           "high_price": 81900.0,
           "entry_date": "2026-12-31"
         }
@@ -70,13 +70,13 @@
       "cash_krw": 15049116.67,
       "equity_krw": 15049116.67,
       "mode": "SAFE_RP",
-      "last_skh_close": 1157000.0,
+      "last_skh_close": 1124000.0,
       "last_eval_date": "2026-12-31",
       "holdings_summary": "단기채/RP(연 2.5%) 100% 안전 대피"
     }
   },
-  "last_updated_kst": "2026-12-31 00:59:11 KST",
-  "cum_return_pct": -0.635,
-  "cum_pnl_krw": -634959.0,
-  "drawdown_pct": -1.2413
+  "last_updated_kst": "2026-12-31 06:59:54 KST",
+  "cum_return_pct": -0.7523,
+  "cum_pnl_krw": -752259.0,
+  "drawdown_pct": -1.3579
 }
