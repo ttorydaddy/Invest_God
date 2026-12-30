@@ -1,5 +1,5 @@
 {
-  "generated_at_kst": "2026-12-30 15:01:58 KST",
+  "generated_at_kst": "2026-12-31 00:20:19 KST",
   "disclaimer": "참고용 공개 수급 지표 — 자동매매 룰(Turbo-1/D-3/L-3/로켓)에 일절 미개입",
   "stablecoin_mcap": {
     "status": "OK",
@@ -16,16 +16,16 @@
   "ibit_etf": {
     "status": "OK",
     "ticker": "IBIT",
-    "as_of_date": "2026-12-29",
-    "close_usd": 27.11,
-    "ma20_usd": 27.51,
-    "gap_ma20_pct": -1.45,
-    "ret_5d_pct": 7.28,
-    "avg_dvol_5d_billion_usd": 1.51,
-    "vol_ratio_5d_vs_20d": 0.66,
-    "traffic_light": "YELLOW",
-    "label": "관망 🟡",
-    "comment_kr": "IBIT가 20일선 대비 -1.45%(5일 +7.28%)로 기관 수급 방향성 탐색 구간입니다."
+    "as_of_date": "2026-12-30",
+    "close_usd": 27.69,
+    "ma20_usd": 27.19,
+    "gap_ma20_pct": 1.86,
+    "ret_5d_pct": 4.14,
+    "avg_dvol_5d_billion_usd": 1.15,
+    "vol_ratio_5d_vs_20d": 0.52,
+    "traffic_light": "GREEN",
+    "label": "기관 강세 🟢",
+    "comment_kr": "IBIT가 20일선(+1.86%) 위에서 5일 +4.14% 상승하며 미국 기관 수급이 우호적입니다."
   },
   "fear_and_greed": {
     "status": "OK",
