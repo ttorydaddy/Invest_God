@@ -3,11 +3,11 @@
   "dry_run": true,
   "trial_days": 30,
   "start_date": "2026-11-23",
-  "last_updated_date": "2027-01-02",
-  "day_num": 41,
+  "last_updated_date": "2027-01-03",
+  "day_num": 42,
   "initial_capital_krw": 100000000.0,
   "hwm_krw": 100613966.38,
-  "total_equity_krw": 99166235.99,
+  "total_equity_krw": 99167677.66,
   "buckets": {
     "crypto_short_turbo1": {
       "name": "① 단기 코인 (Turbo-1)",
@@ -20,10 +20,10 @@
     "krx_medium_d3": {
       "name": "② 중기 KRX (D-3)",
       "initial_krw": 28330000.0,
-      "cash_krw": 5997271.6,
-      "equity_krw": 28229271.6,
-      "last_interest_date": "2027-01-02",
-      "last_action_date": "2027-01-02",
+      "cash_krw": 5997682.37,
+      "equity_krw": 28229682.37,
+      "last_interest_date": "2027-01-03",
+      "last_action_date": "2027-01-03",
       "holdings_summary": "보유: 메지온(69주), 삼천당제약(21주), 에코프로비엠(49주), 에스티팜(60주)",
       "positions": {
         "140410": {
@@ -94,16 +94,16 @@
     "skh_rocket_2x": {
       "name": "④ 하이닉스 2배 로켓",
       "initial_krw": 15010000.0,
-      "cash_krw": 15051178.26,
-      "equity_krw": 15051178.26,
+      "cash_krw": 15052209.16,
+      "equity_krw": 15052209.16,
       "mode": "SAFE_RP",
       "last_skh_close": 1124000.0,
-      "last_eval_date": "2027-01-02",
+      "last_eval_date": "2027-01-03",
       "holdings_summary": "단기채/RP(연 2.5%) 100% 안전 대피"
     }
   },
-  "last_updated_kst": "2027-01-02 14:54:18 KST",
-  "cum_return_pct": -0.8338,
-  "cum_pnl_krw": -833764.0,
-  "drawdown_pct": -1.4389
+  "last_updated_kst": "2027-01-03 00:16:13 KST",
+  "cum_return_pct": -0.8323,
+  "cum_pnl_krw": -832322.0,
+  "drawdown_pct": -1.4375
 }
