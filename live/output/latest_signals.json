@@ -1,6 +1,6 @@
 {
-  "generated_at_kst": "2027-01-03 00:16:08 KST",
-  "generated_at_utc": "2027-01-02 15:16:13 UTC",
+  "generated_at_kst": "2027-01-03 05:41:27 KST",
+  "generated_at_utc": "2027-01-02 20:41:30 UTC",
   "dry_run": true,
   "portfolio_version": "Master Portfolio v2 (85:15 Barbell)",
   "portfolio_weights_pct": {
@@ -210,9 +210,9 @@
           "ticker": "KRW-BTC",
           "status": "OK",
           "as_of_date": "2027-01-02",
-          "close": 63517000.0,
-          "ma120": 93335800.0,
-          "gap_ma120_pct": -31.95,
+          "close": 63993000.0,
+          "ma120": 93339766.67,
+          "gap_ma120_pct": -31.44,
           "regime": "SAFE_HAVEN",
           "base_weight_pct": 30.0,
           "target_weight_pct": 0.0
